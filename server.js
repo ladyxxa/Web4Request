@@ -19,7 +19,6 @@ app.get('/id/:N', (req, res) => {
         path: `/users/${userId}`,
         method: 'GET',
         headers: {
-            // Content-Type отсутствует!
         }
     };
     
