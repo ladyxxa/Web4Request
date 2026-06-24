@@ -49,7 +49,7 @@ app.get('/id/:N', (req, res) => {
 });
 
 app.get('/', (req, res) => {
-    res.send('Moodle App Server. Use /login or /id/{N}');
+    res.send(' /login или /id/{N}');
 });
 
 app.listen(PORT, () => {
